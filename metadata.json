@@ -1,0 +1,8 @@
+{
+  "name": "PSLE & O-Level Study Countdown Maker",
+  "description": "Customize countdown days, subjects, progress bars & error log",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
